@@ -1,1 +1,1 @@
-{"versionCode":22,"versionName":"4.2","apkUrl":"https://smiley404-code.github.io/dialer-app/Dialer_4.2.apk","notes":"Keypad fixes: the green call button now always opens the call screen, a Paste button appears when you copy a number (long-press the number works too), and digits you press during a call now show on screen."}
+{"versionCode":23,"versionName":"4.3","apkUrl":"https://smiley404-code.github.io/dialer-app/Dialer_4.3.apk","notes":"Call screen shows the dialed number and Calling... the moment you tap the green call button, even before the call connects."}
